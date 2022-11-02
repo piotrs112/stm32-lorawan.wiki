@@ -20,4 +20,4 @@ TODO picture
 ![298120824_1088848811792068_5626581219510290545_n](https://user-images.githubusercontent.com/37670054/199451512-1c949fc1-3028-40ae-bb9f-02223693cbd0.png)
 
 ## STM32 caveats
-We have tried to use the I-CUBE-LRWAN software expansion from ST, but did not succeed. More on that here.
+We have tried to use the I-CUBE-LRWAN software expansion from ST, but did not succeed. More on that [here](Trying-to-make-I-CUBE-LRWAN-work).
