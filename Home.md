@@ -1,5 +1,5 @@
 # STM32 LoRa
-This project uses Nucleo STM32L152RE dev boards with USI STM32 LoRa Expansion (I-NUCLEO-LRWAN1) shields. A BME280 temperature
+This project uses Nucleo STM32L152RE dev boards with USI STM32 LoRa Expansion (I-NUCLEO-LRWAN1) shields. A BME280 sensor.
 
 ## Idea
 The idea is to use a Nucleo with a LoRa shield and the BME280 temperature, humidity and pressure sensor to gather weather data and send them to another Nucleo wirelessly. Then, the other Nucleo will share the data over UART (with a computer or another embedded system).
@@ -11,7 +11,7 @@ The hardware has been tested by using an Arduino example for LoRa ping pong. To 
 - Follow [these instructions](https://github.com/stm32duino/wiki/wiki/Getting-Started) to set up the STM32 boards (but choose the Nucleo L152RE instead)
 - Install the `STM32duino I-NUCLEO-LRWAN1` library
 - From `File->Examples->STM32duino I-NUCLEO-LRWAN1` select `LoRaPingPong`
-- Modify the code: change `HardwareSerial SerialLora(D0, D1);` to `HardwareSerial SerialLora(D2, D8);` and make necessery hardware modifications as shown below:
+- Modify the code: change `HardwareSerial SerialLora(D0, D1);` to `HardwareSerial SerialLora(D2, D8);` and make necessery hardware modifications as below:
 
 ![image](https://user-images.githubusercontent.com/37670054/199607570-53d4c148-e2e6-481e-8a26-3cd50144f5a8.png)
 
