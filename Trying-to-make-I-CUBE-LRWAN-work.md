@@ -4,7 +4,7 @@ First, we have tried the [I-CUBE-LRWAN version 2.1.0 software expansion package]
 It seems the shield does not work with the newer versions of the I-CUBE-LRWAN (>1.2.2) and the only available one is 2.1.0.
 
 # Older versions of I-CUBE-LRWAN
-We have found the older versions of the I-CUBE-LRWAN software extension on STM's Japanese website. It does require an account to download (which even then does not work ~90% of the time) and the website is in Japanese only, so the 1.1.0 version of I-CUBE-LRWAN has been committed to the repository. For other versions please contact @piotrs112.
+We have found the older versions of the I-CUBE-LRWAN software extension on [STM's Japanese website](https://www.stmcu.jp/design/sw_dev/firmware/54690/). It does require an account to download (which even then does not work ~90% of the time) and the website is in Japanese only, so the 1.1.0 version of I-CUBE-LRWAN has been committed to the repository. For other versions please contact @piotrs112.
 
 # Patching the I-CUBE-LRWAN
 [The official shield repo](https://github.com/USIWP1Module/USI_I-NUCLEO-LRWAN1) instructs to patch the I-CUBE-LRWAN with some code changes, mainly in the driver to properly change the antenna read/write modes. The uploaded I-CUBE-LRWAN v1.1.0 has already been patched with these changes. For the unpatched version of the software extension please revert the patch commit.
