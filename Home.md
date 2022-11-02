@@ -1,5 +1,5 @@
 # STM32 LoRa
-This project uses Nucleo STM32L152RE dev boards with USI STM32 LoRa Expansion (I-NUCLEO-LRWAN1) shields. A BME280 sensor.
+This project uses Nucleo STM32L152RE dev boards with USI STM32 LoRa Expansion (I-NUCLEO-LRWAN1) shields and a BME280 sensor.
 
 ## Idea
 The idea is to use a Nucleo with a LoRa shield and the BME280 temperature, humidity and pressure sensor to gather weather data and send them to another Nucleo wirelessly. Then, the other Nucleo will share the data over UART (with a computer or another embedded system).
