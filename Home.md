@@ -24,7 +24,7 @@ The hardware has been tested by using an Arduino example for LoRa ping pong. To 
 
 
 ## BME280 sensor
-The only [library](https://github.com/adafruit/Adafruit_BME280_Library) for BME280 that we found was for ArduinoIDE. We have tried to compile it in STM32CubeIDE (dedicated software for STM boards). Unfortunately, it led us to compile the whole Arduino core.
+The only [library](https://github.com/adafruit/Adafruit_BME280_Library) for BME280 that we found was for ArduinoIDE. We have tried to compile it within STM32CubeIDE (dedicated software for STM boards). Unfortunately, it led us to compile the whole Arduino core.
 
 ## STM32 caveats
 We have tried to use the I-CUBE-LRWAN software expansion from ST, but did not succeed. More on that [here](Trying-to-make-I-CUBE-LRWAN-work).
