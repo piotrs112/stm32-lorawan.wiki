@@ -4,7 +4,7 @@ This project uses Nucleo STM32L152RE dev boards with USI STM32 LoRa Expansion (I
 ## Idea
 The idea is to use a Nucleo with a LoRa shield and the BME280 temperature, humidity and pressure sensor to gather weather data and send them to another Nucleo wirelessly. Then, the other Nucleo will share the data over UART (with a computer or another embedded system).
 
-## Hardware tests
+## Hardware tests in ArduinoIDE
 The hardware has been tested by using an Arduino example for LoRa ping pong. To recreate:
 
 - Install Arduino IDE (we used 1.8.19)
@@ -21,7 +21,7 @@ The hardware has been tested by using an Arduino example for LoRa ping pong. To 
 ![298120824_1088848811792068_5626581219510290545_n](https://user-images.githubusercontent.com/37670054/199451512-1c949fc1-3028-40ae-bb9f-02223693cbd0.png)
 
 ## Hardware tests in STM32CubeIDE
-
+We started an example project using STM32CubeIDE to confirm that Nucleo 64 board works correctly. The object of the program was to control the LED and make it blink for one minute.
 
 ## BME280 sensor
 The only [library](https://github.com/adafruit/Adafruit_BME280_Library) for BME280 that we found was for ArduinoIDE. We have tried to compile it within STM32CubeIDE (dedicated software for STM boards). Unfortunately, it led us to compile the whole Arduino core.
